@@ -2698,3 +2698,41 @@ fetched_at,city,source,target_time,temp_c,humidity,weather_desc,is_rain
 2026-12-02 18:00:37,GWW IPB University (Bogor),Open-Meteo,2026-12-03 21:00:00,24.4,98,WMO_0,0
 2026-12-02 18:00:37,GWW IPB University (Bogor),Open-Meteo,2026-12-03 22:00:00,24.1,98,WMO_0,0
 2026-12-02 18:00:37,GWW IPB University (Bogor),Open-Meteo,2026-12-03 23:00:00,23.8,97,WMO_1,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-03 00:00:00,27,94,Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-03 03:00:00,26,95,Cerah Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-03 06:00:00,26,94,Cerah Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-03 09:00:00,28,81,Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-03 12:00:00,32,65,Hujan Ringan,1
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-03 15:00:00,30,72,Hujan Ringan,1
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-03 18:00:00,27,87,Cerah Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-03 21:00:00,27,90,Cerah,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-04 00:00:00,26,94,Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-04 03:00:00,25,97,Cerah Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-04 06:00:00,25,96,Cerah,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-04 09:00:00,30,74,Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-04 12:00:00,32,69,Cerah,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-04 15:00:00,31,67,Cerah Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-04 18:00:00,27,84,Cerah,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-04 21:00:00,27,89,Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-05 00:00:00,26,94,Cerah Berawan,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-05 03:00:00,25,91,Cerah,0
+2026-12-03 00:00:39,Maroedja Sports Park (Jakbar),BMKG,2026-12-05 06:00:00,25,89,Cerah,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-03 00:00:00,23,94,Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-03 03:00:00,22,93,Cerah Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-03 06:00:00,23,92,Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-03 09:00:00,29,71,Cerah Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-03 12:00:00,32,66,Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-03 15:00:00,27,86,Hujan Ringan,1
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-03 18:00:00,25,97,Hujan Ringan,1
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-03 21:00:00,24,97,Cerah,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-04 00:00:00,23,97,Cerah Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-04 03:00:00,22,97,Cerah Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-04 06:00:00,23,97,Cerah Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-04 09:00:00,29,74,Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-04 12:00:00,31,61,Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-04 15:00:00,29,71,Hujan Ringan,1
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-04 18:00:00,26,87,Hujan Ringan,1
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-04 21:00:00,25,92,Cerah Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-05 00:00:00,23,93,Cerah Berawan,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-05 03:00:00,22,93,Cerah,0
+2026-12-03 00:00:39,GWW IPB University (Bogor),BMKG,2026-12-05 06:00:00,23,91,Cerah,0
