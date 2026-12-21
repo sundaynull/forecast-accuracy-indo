@@ -12484,3 +12484,43 @@ fetched_at,city,source,target_time,temp_c,humidity,weather_desc,is_rain
 2026-12-21 06:38:23,GWW IPB University (Bogor),Open-Meteo,2026-12-22 21:00:00,25.1,93,WMO_3,0
 2026-12-21 06:38:23,GWW IPB University (Bogor),Open-Meteo,2026-12-22 22:00:00,24.4,94,WMO_3,0
 2026-12-21 06:38:23,GWW IPB University (Bogor),Open-Meteo,2026-12-22 23:00:00,23.6,96,WMO_45,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-21 13:00:00,28,86,Hujan Ringan,1
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-21 16:00:00,26,91,Hujan Ringan,1
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-21 19:00:00,25,95,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-21 22:00:00,25,93,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-22 01:00:00,25,91,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-22 04:00:00,25,92,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-22 07:00:00,27,82,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-22 10:00:00,30,74,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-22 13:00:00,31,66,Hujan Ringan,1
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-22 16:00:00,29,75,Cerah,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-22 19:00:00,27,84,Cerah Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-22 22:00:00,26,87,Cerah Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-23 01:00:00,26,89,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-23 04:00:00,25,89,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-23 07:00:00,28,83,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-23 10:00:00,31,64,Cerah,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-23 13:00:00,32,67,Hujan Ringan,1
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-23 16:00:00,28,89,Hujan Ringan,1
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-23 19:00:00,26,87,Berawan,0
+2026-12-21 12:00:41,Maroedja Sports Park (Jakbar),BMKG,2026-12-23 22:00:00,26,92,Cerah Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-21 13:00:00,26,93,Hujan Sedang,1
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-21 16:00:00,26,96,Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-21 19:00:00,25,96,Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-21 22:00:00,24,96,Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-22 01:00:00,24,96,Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-22 04:00:00,23,96,Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-22 07:00:00,26,87,Cerah Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-22 10:00:00,29,71,Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-22 13:00:00,30,74,Hujan Lebat,1
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-22 16:00:00,28,79,Hujan Petir,1
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-22 19:00:00,25,88,Cerah Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-22 22:00:00,24,94,Cerah Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-23 01:00:00,23,93,Cerah Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-23 04:00:00,22,92,Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-23 07:00:00,27,77,Hujan Sedang,1
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-23 10:00:00,30,65,Hujan Sedang,1
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-23 13:00:00,30,71,Hujan Ringan,1
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-23 16:00:00,28,81,Hujan Ringan,1
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-23 19:00:00,25,92,Berawan,0
+2026-12-21 12:00:41,GWW IPB University (Bogor),BMKG,2026-12-23 22:00:00,24,95,Berawan,0
