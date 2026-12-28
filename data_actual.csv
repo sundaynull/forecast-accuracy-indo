@@ -238,3 +238,5 @@ fetched_at,city,observed_time,temp_c,humidity,precipitation_mm,weather_code,is_r
 2026-12-28 12:00:41,GWW IPB University (Bogor),2026-12-28 12:00,30.3,74,0.23,53,1
 2026-12-28 18:00:43,Maroedja Sports Park (Jakbar),2026-12-28 18:00,28.0,82,0.0,3,0
 2026-12-28 18:00:43,GWW IPB University (Bogor),2026-12-28 18:00,26.4,95,0.03,51,1
+2026-12-29 00:00:46,Maroedja Sports Park (Jakbar),2026-12-29 00:00,26.3,88,0.0,3,0
+2026-12-29 00:00:46,GWW IPB University (Bogor),2026-12-29 00:00,24.6,95,0.0,3,0
