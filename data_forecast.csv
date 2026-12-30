@@ -17268,3 +17268,138 @@ fetched_at,city,source,target_time,temp_c,humidity,weather_desc,is_rain
 2026-12-31 00:00:46,GWW IPB University (Bogor),Open-Meteo,2027-01-01 21:00:00,25.6,93,WMO_3,0
 2026-12-31 00:00:46,GWW IPB University (Bogor),Open-Meteo,2027-01-01 22:00:00,25.2,94,WMO_51,1
 2026-12-31 00:00:46,GWW IPB University (Bogor),Open-Meteo,2027-01-01 23:00:00,25.0,94,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2026-12-31 06:00:00,26,94,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2026-12-31 09:00:00,29,78,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2026-12-31 12:00:00,31,71,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2026-12-31 15:00:00,28,83,Hujan Ringan,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2026-12-31 18:00:00,28,82,Hujan Ringan,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2026-12-31 21:00:00,27,86,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 00:00:00,25,93,Hujan Ringan,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 03:00:00,26,92,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 06:00:00,26,89,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 09:00:00,28,82,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 12:00:00,31,70,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 15:00:00,31,66,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 18:00:00,29,81,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 21:00:00,28,84,Cerah Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 00:00:00,26,90,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 03:00:00,26,94,Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 06:00:00,26,96,Cerah Berawan,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 00:00:00,27.2,92,WMO_2,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 01:00:00,26.5,90,WMO_55,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 02:00:00,26.0,92,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 03:00:00,25.6,94,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 04:00:00,25.6,94,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 05:00:00,25.6,94,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 06:00:00,25.8,93,WMO_2,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 07:00:00,26.6,91,WMO_1,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 08:00:00,28.3,83,WMO_2,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 09:00:00,29.8,74,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 10:00:00,31.3,65,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 11:00:00,32.0,63,WMO_2,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 12:00:00,29.4,74,WMO_53,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 13:00:00,29.9,74,WMO_80,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 14:00:00,31.2,72,WMO_53,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 15:00:00,31.1,71,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 16:00:00,30.5,73,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 17:00:00,27.2,88,WMO_80,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 18:00:00,26.6,92,WMO_53,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 19:00:00,26.3,95,WMO_53,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 20:00:00,26.2,95,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 21:00:00,26.3,95,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 22:00:00,26.2,94,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2026-12-31 23:00:00,26.1,93,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 00:00:00,25.9,92,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 01:00:00,25.4,91,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 02:00:00,25.1,92,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 03:00:00,25.0,93,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 04:00:00,25.0,93,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 05:00:00,25.1,90,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 06:00:00,25.1,89,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 07:00:00,26.0,86,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 08:00:00,27.1,83,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 09:00:00,27.9,81,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 10:00:00,29.2,77,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 11:00:00,30.8,71,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 12:00:00,31.1,70,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 13:00:00,31.3,68,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 14:00:00,31.4,68,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 15:00:00,30.6,72,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 16:00:00,29.2,79,WMO_53,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 17:00:00,29.0,80,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 18:00:00,28.0,83,WMO_51,1
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 19:00:00,27.0,88,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 20:00:00,26.5,89,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 21:00:00,26.1,91,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 22:00:00,25.9,92,WMO_3,0
+2026-12-31 06:00:45,Maroedja Sports Park (Jakbar),Open-Meteo,2027-01-01 23:00:00,25.7,94,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2026-12-31 07:00:00,25,92,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2026-12-31 10:00:00,29,74,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2026-12-31 13:00:00,30,73,Hujan Ringan,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2026-12-31 16:00:00,27,88,Hujan Ringan,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2026-12-31 19:00:00,25,96,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2026-12-31 22:00:00,25,93,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-01 01:00:00,24,96,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-01 04:00:00,24,96,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-01 07:00:00,25,94,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-01 10:00:00,29,75,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-01 13:00:00,30,71,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-01 16:00:00,29,77,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-01 19:00:00,27,90,Hujan Ringan,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-01 22:00:00,25,93,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-02 01:00:00,24,94,Cerah Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-02 04:00:00,23,94,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-02 07:00:00,25,91,Cerah Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-02 10:00:00,29,70,Cerah Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-02 13:00:00,30,71,Cerah Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-02 16:00:00,28,85,Hujan Ringan,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-02 19:00:00,26,95,Hujan Ringan,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),BMKG,2027-01-02 22:00:00,25,97,Berawan,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 00:00:00,25.8,90,WMO_2,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 01:00:00,25.5,90,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 02:00:00,25.2,92,WMO_2,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 03:00:00,25.3,90,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 04:00:00,25.5,88,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 05:00:00,25.3,89,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 06:00:00,25.0,91,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 07:00:00,26.4,90,WMO_2,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 08:00:00,28.0,83,WMO_0,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 09:00:00,28.6,78,WMO_55,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 10:00:00,29.8,72,WMO_53,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 11:00:00,29.0,77,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 12:00:00,28.7,79,WMO_53,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 13:00:00,28.7,80,WMO_55,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 14:00:00,29.3,74,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 15:00:00,29.6,75,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 16:00:00,29.2,77,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 17:00:00,26.0,91,WMO_95,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 18:00:00,25.4,95,WMO_81,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 19:00:00,25.4,96,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 20:00:00,25.4,97,WMO_53,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 21:00:00,25.6,95,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 22:00:00,25.4,97,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2026-12-31 23:00:00,25.3,96,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 00:00:00,25.3,94,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 01:00:00,25.0,95,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 02:00:00,24.8,96,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 03:00:00,24.5,97,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 04:00:00,24.4,96,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 05:00:00,24.4,94,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 06:00:00,24.4,94,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 07:00:00,25.2,94,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 08:00:00,26.7,89,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 09:00:00,28.4,79,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 10:00:00,30.0,72,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 11:00:00,29.1,74,WMO_53,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 12:00:00,29.1,77,WMO_53,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 13:00:00,29.3,77,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 14:00:00,28.9,79,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 15:00:00,28.0,82,WMO_51,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 16:00:00,27.9,83,WMO_53,1
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 17:00:00,27.3,86,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 18:00:00,26.5,91,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 19:00:00,26.1,93,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 20:00:00,25.6,95,WMO_3,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 21:00:00,25.1,97,WMO_2,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 22:00:00,24.6,97,WMO_2,0
+2026-12-31 06:00:45,GWW IPB University (Bogor),Open-Meteo,2027-01-01 23:00:00,24.4,96,WMO_2,0
