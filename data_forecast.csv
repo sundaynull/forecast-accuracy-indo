@@ -17803,3 +17803,42 @@ fetched_at,city,source,target_time,temp_c,humidity,weather_desc,is_rain
 2027-01-01 00:00:42,GWW IPB University (Bogor),Open-Meteo,2027-01-02 21:00:00,24.8,99,WMO_3,0
 2027-01-01 00:00:42,GWW IPB University (Bogor),Open-Meteo,2027-01-02 22:00:00,24.8,99,WMO_3,0
 2027-01-01 00:00:42,GWW IPB University (Bogor),Open-Meteo,2027-01-02 23:00:00,24.7,95,WMO_53,1
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 06:00:00,24,93,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 09:00:00,28,83,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 12:00:00,31,69,Cerah Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 15:00:00,28,80,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 18:00:00,27,88,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-01 21:00:00,27,90,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 00:00:00,26,93,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 03:00:00,26,94,Cerah Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 06:00:00,26,94,Cerah,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 09:00:00,29,75,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 12:00:00,31,67,Cerah,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 15:00:00,30,77,Cerah,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 18:00:00,27,90,Hujan Ringan,1
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-02 21:00:00,25,96,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-03 00:00:00,26,95,Cerah Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-03 03:00:00,25,94,Berawan,0
+2027-01-01 06:00:56,Maroedja Sports Park (Jakbar),BMKG,2027-01-03 06:00:00,24,96,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-01 07:00:00,24,95,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-01 10:00:00,29,73,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-01 13:00:00,28,85,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-01 16:00:00,27,91,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-01 19:00:00,25,94,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-01 22:00:00,24,94,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-02 01:00:00,24,93,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-02 04:00:00,23,93,Cerah Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-02 07:00:00,25,88,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-02 10:00:00,30,67,Cerah,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-02 13:00:00,32,59,Cerah,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-02 16:00:00,29,80,Cerah Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-02 19:00:00,26,95,Hujan Ringan,1
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-02 22:00:00,25,97,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-03 01:00:00,24,95,Cerah Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-03 04:00:00,24,95,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-03 07:00:00,24,95,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-03 10:00:00,29,73,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-03 13:00:00,30,72,Berawan,0
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-03 16:00:00,25,93,Hujan Ringan,1
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-03 19:00:00,24,97,Hujan Ringan,1
+2027-01-01 06:00:56,GWW IPB University (Bogor),BMKG,2027-01-03 22:00:00,24,97,Berawan,0
